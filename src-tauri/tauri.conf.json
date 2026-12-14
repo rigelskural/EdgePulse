@@ -1,0 +1,59 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "EdgePulse",
+  "version": "0.1.0",
+  "identifier": "com.edgepulse.visualizer",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "settings",
+        "title": "EdgePulse - 屏幕边缘音乐频谱",
+        "url": "index.html",
+        "width": 980,
+        "height": 680,
+        "minWidth": 820,
+        "minHeight": 580,
+        "resizable": true,
+        "center": true,
+        "visible": true,
+        "decorations": true
+      },
+      {
+        "label": "overlay",
+        "title": "EdgePulse Overlay",
+        "url": "overlay.html",
+        "fullscreen": false,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "resizable": false,
+        "shadow": false,
+        "focus": false,
+        "visible": true,
+        "width": 1280,
+        "height": 720,
+        "x": 0,
+        "y": 0
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/icon.ico"
+    ]
+  }
+}
