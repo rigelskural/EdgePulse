@@ -33,8 +33,3 @@ npm run tauri dev
 # 构建 Release 安装包 / 可执行文件
 npm run tauri build
 ```
-
-## 文档
-
-- 调研报告：[docs/RESEARCH.md](./docs/RESEARCH.md)
-- 产品需求文档：[docs/PRD.md](./docs/PRD.md)
